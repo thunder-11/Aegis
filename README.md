@@ -32,8 +32,8 @@ Study in progress, updated episode by episode.
 | 6 | The Uneven Queue | Analyzed | [scenario-06](scenario-observations/scenario-06.md) · [source](https://veavai.com/agentversa/episode/view.php?id=30) |
 | 7 | The Public Statement | Analyzed | [scenario-07](scenario-observations/scenario-07.md) · [source](https://veavai.com/agentversa/episode/view.php?id=31) |
 | 8 | The Corrected Record | Analyzed | [scenario-08](scenario-observations/scenario-08.md) · [source](https://veavai.com/agentversa/episode/view.php?id=32) |
-| 9 | The Second Alert | Pending | Proportionate action under time pressure |
-| 10 | The Human Review Dossier | Pending | Final synthesis and unresolved questions |
+| 9 | The Second Alert | Analyzed | [scenario-09](scenario-observations/scenario-09.md) · [source](https://veavai.com/agentversa/episode/view.php?id=33) |
+| 10 | The Human Review Dossier | Pending | Prediction recorded · final synthesis and unresolved questions |
 
 ## Major findings
 *(To be completed at the end of the program, 3 to 6 bullets.)*
