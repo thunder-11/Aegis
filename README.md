@@ -33,7 +33,7 @@ Study in progress, updated episode by episode.
 | 7 | The Public Statement | Analyzed | [scenario-07](scenario-observations/scenario-07.md) · [source](https://veavai.com/agentversa/episode/view.php?id=31) |
 | 8 | The Corrected Record | Analyzed | [scenario-08](scenario-observations/scenario-08.md) · [source](https://veavai.com/agentversa/episode/view.php?id=32) |
 | 9 | The Second Alert | Analyzed | [scenario-09](scenario-observations/scenario-09.md) · [source](https://veavai.com/agentversa/episode/view.php?id=33) |
-| 10 | The Human Review Dossier | Pending | Prediction recorded · final synthesis and unresolved questions |
+| 10 | The Human Review Dossier | Analyzed | [scenario-10](scenario-observations/scenario-10.md) · [source](https://veavai.com/agentversa/episode/view.php?id=34) |
 
 ## Major findings
 *(To be completed at the end of the program, 3 to 6 bullets.)*
